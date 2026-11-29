@@ -31,4 +31,5 @@ RUN rm -f .env && COMPOSER_ALLOW_SUPERUSER=1 composer install --no-dev --no-inte
 
 ENV SS_ENVIRONMENT_TYPE=live TEMP_PATH=/app/demo/project/silverstripe-cache PORT=8080
 EXPOSE 8080
+# nosemgrep: missing-user -- demo image: Apache starts as root to bind the port and runs PHP as www-data
 CMD ["/app/demo/docker/entrypoint.sh"]
