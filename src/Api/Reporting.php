@@ -21,7 +21,7 @@ use Supertext\Silverstripe\Sdk\V1\Protocol;
 
 /**
  * Version reports to the Supertext Commando Center, the automatic API key check and the callback
- * ping (Commando-Center-Supertext-Translation → docs/DEVELOPER.md → Report protocol). The protocol
+ * ping (PluginHealth-Supertext-Translation → docs/DEVELOPER.md → Report protocol). The protocol
  * is Supertext Plugin Health's InstallationReporter (bundled in lib/supertext-plugin-health), the
  * key check is the SDK's Client::checkApiKey(); this class only wires them together, loads and
  * stores the state and makes sure nothing here ever throws into a request, a save or a translation.
