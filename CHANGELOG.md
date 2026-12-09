@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## Unreleased
 
+### Changed
+
+- Tested with Silverstripe framework 6.3.16, CMS 6.3.4, Fluent 8.2.5 and Elemental 6.2.6: the demo and its CI check now run them (with Guzzle 7.17.4).
+
 ## 1.1.0 — 2026-11-26
 
 ### Added
