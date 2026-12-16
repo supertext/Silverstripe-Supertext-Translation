@@ -317,6 +317,7 @@ Major updates the module can't take are ignored in `.github/dependabot.yml`:
 
 - `phpunit/phpunit` >=13: PHPUnit 13 needs PHP 8.4; the module supports PHP 8.3 (Silverstripe 6's minimum, CI tests 8.3).
 - `guzzlehttp/guzzle` >=8: silverstripe/framework 6 requires `guzzlehttp/guzzle` ^7.9, so Guzzle 8 can't be installed next to it.
+- `docker/library/php` minor lines (8.5 → 8.6, demo image): on `php:8.6-apache` the demo doesn't start (December 2026: the image has no `mb_regex_encoding()`, which Silverstripe framework 6.3 calls at start), so it stays on `php:8.5-apache`; its digest is still updated.
 
 Remove a rule when the module's minimum version (PHP, Silverstripe) moves up far enough.
 

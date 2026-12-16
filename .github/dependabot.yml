@@ -53,6 +53,10 @@ updates:
     ignore:
       - dependency-name: "*"
         update-types: ["version-update:semver-major"]
+      # A new PHP line (8.5 -> 8.6) is a decision too: Silverstripe has to run on it first
+      # (the php:8.6 image lacks mb_regex_encoding(), which framework 6.3 calls at start, December 2026).
+      - dependency-name: "docker/library/php"
+        update-types: ["version-update:semver-minor"]
     groups:
       docker:
         patterns: ["*"]
