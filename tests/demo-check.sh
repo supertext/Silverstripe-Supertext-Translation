@@ -77,12 +77,12 @@ curl -sf -b "$jar" -F "SecurityID=$token" -F "file=@/tmp/other.html;type=text/ht
 echo "translation files OK"
 
 # Commando Center: public ping (no login), version reports to the stand-in, state in SupertextState.
-test "$(curl -s "$B/supertext/ping?challenge=ci-challenge-0123456789")" = '{"ok":true,"plugin":"Silverstripe-Supertext-Translation","challenge":"ci-challenge-0123456789"}'
+test "$(curl -s "$B/supertext/ping?challenge=ci-challenge-0123456789")" = '{"ok":true,"plugin":"silverstripe-supertext-translation","challenge":"ci-challenge-0123456789"}'
 test "$(curl -s -o /dev/null -w '%{http_code}' "$B/supertext/ping?challenge=bad")" = 400
 headers=$(curl -s -D - -o /dev/null "$B/supertext/ping?challenge=ci-challenge-0123456789")
 grep -qi '^cache-control:.*no-store' <<< "$headers"
 reports=$(curl -sf http://127.0.0.1:8765/reports)
-jq -e --arg cb "$B/supertext/ping" 'map(select(.event == "installed" and .plugin.name == "Silverstripe-Supertext-Translation" and .system.name == "Silverstripe CMS" and .callback.url == $cb and .api_key_check.status == "ok")) | length == 1' <<< "$reports" > /dev/null
+jq -e --arg cb "$B/supertext/ping" 'map(select(.event == "installed" and .plugin.name == "silverstripe-supertext-translation" and .system.name == "Silverstripe CMS" and .callback.url == $cb and .api_key_check.status == "ok")) | length == 1' <<< "$reports" > /dev/null
 jq -e 'map(select(.event == "check")) | length >= 1' <<< "$reports" > /dev/null
 if grep -qF '"anything"' <<< "$reports"; then echo "The API key appeared in a report"; exit 1; fi
 q "select Value from SupertextState where \`Key\`='reporter'" | grep > /dev/null '"status":"ok"'

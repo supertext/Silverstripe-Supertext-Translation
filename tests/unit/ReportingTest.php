@@ -84,7 +84,7 @@ final class ReportingTest extends TestCase
         $report = $this->reports()[0];
         self::assertSame('installed', $report['event']);
         self::assertSame('https://cms.example.ch/', $report['site_url']);
-        self::assertSame(['name' => 'Silverstripe-Supertext-Translation', 'version' => '0.3.0'], $report['plugin']);
+        self::assertSame(['name' => 'silverstripe-supertext-translation', 'version' => '0.3.0'], $report['plugin']);
         self::assertSame(['name' => 'Silverstripe CMS', 'version' => '6.1.0'], $report['system']);
         self::assertSame('PHP', $report['runtime']['name']);
         self::assertSame(['url' => 'https://cms.example.ch/supertext/ping'], $report['callback']);
@@ -242,7 +242,7 @@ final class ReportingTest extends TestCase
         $ok = Reporting::ping('abcdefghijklmnop_-12', true);
         self::assertSame(200, $ok->status);
         self::assertSame(['Content-Type' => 'application/json', 'Cache-Control' => 'no-store'], $ok->headers);
-        self::assertSame('{"ok":true,"plugin":"Silverstripe-Supertext-Translation","challenge":"abcdefghijklmnop_-12"}', $ok->body);
+        self::assertSame('{"ok":true,"plugin":"silverstripe-supertext-translation","challenge":"abcdefghijklmnop_-12"}', $ok->body);
 
         self::assertSame(400, Reporting::ping('short', true)->status);
         self::assertSame(400, Reporting::ping('<script>alert(1)</script>xxxxxxxx', true)->status);

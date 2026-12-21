@@ -6,6 +6,7 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ### Changed
 
+- Version reports and the ping answer name the plugin by its slug, `silverstripe-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Silverstripe-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
 - Tested with Silverstripe framework 6.3.18, CMS 6.3.4, Fluent 8.2.5 and Elemental 6.2.6: the demo and its CI check now run them (with Guzzle 7.19.0).
 
 ## 1.1.0 — 2026-11-26

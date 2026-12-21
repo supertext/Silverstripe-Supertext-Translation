@@ -33,6 +33,8 @@ final class Reporting
 {
     /** The GitHub repository name, as the center expects it. */
     public const PLUGIN_NAME = 'Silverstripe-Supertext-Translation';
+    /** The plugin's slug for Supertext Plugin Health: its GitHub repository name in lower case (integrations-demo-assets → DEMOS.md). */
+    public const PLUGIN_SLUG = 'silverstripe-supertext-translation';
 
     public const SYSTEM_NAME = 'Silverstripe CMS';
 
@@ -73,7 +75,7 @@ final class Reporting
     /** The ping route's answer: 200 with the challenge, 400 for a bad one, 404 while reports are off. */
     public static function ping(mixed $challenge, bool $enabled): PingResponse
     {
-        return InstallationReporter::pingResponse(\is_string($challenge) ? $challenge : null, self::PLUGIN_NAME, $enabled);
+        return InstallationReporter::pingResponse(\is_string($challenge) ? $challenge : null, self::PLUGIN_SLUG, $enabled);
     }
 
     /** @param (callable(): iterable<mixed>)|null $languages the language mapping every report of this reporter carries */
@@ -82,7 +84,7 @@ final class Reporting
         return new InstallationReporter(
             enabled: $this->enabled,
             siteUrl: $this->siteUrl,
-            pluginName: self::PLUGIN_NAME,
+            pluginName: self::PLUGIN_SLUG,
             pluginVersion: $this->pluginVersion,
             systemName: self::SYSTEM_NAME,
             keyChecker: new CallableKeyChecker(
