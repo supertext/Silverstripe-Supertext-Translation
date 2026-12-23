@@ -1,6 +1,6 @@
 # Supertext SDK (bundled copy)
 
 PHP part of the [Supertext SDK](https://github.com/Supertext/Supertext-API-SDK-Guide),
-commit `1438aea76d25d90b19e12b60ac91375efaa137c3`, namespace `Supertext\Silverstripe\Sdk` instead of `Supertext\Sdk`.
+commit `143360c8863f32f41fd216b2d09529e381b61ee7`, namespace `Supertext\Silverstripe\Sdk` instead of `Supertext\Sdk`.
 
 Don't edit these files: fix the SDK in its own repository, then run `scripts/vendor-sdk.sh`.

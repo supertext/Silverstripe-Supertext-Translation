@@ -1,6 +1,6 @@
 # Supertext Translation for Silverstripe: public demo (Railway). Build context = repository root:
 #   docker build -f demo/Dockerfile -t supertext-silverstripe-demo .
-FROM public.ecr.aws/docker/library/php:8.5-apache@sha256:256c25149bca6639f538ece3c5dda90684409227dec546b87ca174950569b8f1
+FROM public.ecr.aws/docker/library/php:8.5-apache@sha256:482f5e761acf3dae9115046094165205ec33f6492de9d0f1fc714a634f2b2d5e
 
 ADD --chmod=0755 https://github.com/mlocati/docker-php-extension-installer/releases/download/2.13.4/install-php-extensions /usr/local/bin/
 RUN install-php-extensions mysqli pdo_mysql intl gd zip bcmath exif opcache \

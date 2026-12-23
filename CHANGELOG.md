@@ -7,7 +7,8 @@ All notable changes to this project are documented here. The format follows [Kee
 ### Changed
 
 - Version reports and the ping answer name the plugin by its slug, `silverstripe-supertext-translation`: the GitHub repository name in lower case, the identifier Supertext uses for it everywhere (admin plane, platform-api, Plugin Health). It sent `Silverstripe-Supertext-Translation` before; Plugin Health maps the old name, so the installation keeps its history. Requests to the Supertext API keep their User-Agent.
-- Tested with Silverstripe framework 6.3.18, CMS 6.3.4, Fluent 8.2.5 and Elemental 6.2.6: the demo and its CI check now run them (with Guzzle 7.19.0).
+- Tested with Silverstripe framework 6.3.22, CMS 6.3.5, Fluent 8.2.8 and Elemental 6.2.7: the demo and its CI check now run them (with Guzzle 7.19.1).
+- Bundled Supertext SDK updated from 0.7.0 to 0.8.3: a reviewed translation file whose links or images use the page's own addresses is imported in full (the HTML import accepts an address exactly as it is in the current source). The SDK's API v2 classes come along unused.
 
 ## 1.1.0 — 2026-11-26
 
