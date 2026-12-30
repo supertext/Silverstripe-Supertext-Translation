@@ -521,16 +521,16 @@
         },
         {
             "name": "egulias/email-validator",
-            "version": "4.0.5",
+            "version": "4.0.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/egulias/EmailValidator.git",
-                "reference": "9bef884e12278a7b89b64adbfb9379c021d3c102"
+                "reference": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/9bef884e12278a7b89b64adbfb9379c021d3c102",
-                "reference": "9bef884e12278a7b89b64adbfb9379c021d3c102",
+                "url": "https://api.github.com/repos/egulias/EmailValidator/zipball/e5e9c9f956ab8539002cc7c5569f119cd7b599b5",
+                "reference": "e5e9c9f956ab8539002cc7c5569f119cd7b599b5",
                 "shasum": ""
             },
             "require": {
@@ -576,7 +576,7 @@
             ],
             "support": {
                 "issues": "https://github.com/egulias/EmailValidator/issues",
-                "source": "https://github.com/egulias/EmailValidator/tree/4.0.5"
+                "source": "https://github.com/egulias/EmailValidator/tree/4.0.7"
             },
             "funding": [
                 {
@@ -584,20 +584,20 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-22T16:52:20+00:00"
+            "time": "2026-12-28T15:37:14+00:00"
         },
         {
             "name": "embed/embed",
-            "version": "v4.8.1",
+            "version": "v4.8.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-embed/Embed.git",
-                "reference": "84d02e32b3fa40869e767a5a4d0df0c65a717015"
+                "reference": "e226bd5de3783d05a7387cbe097412ded75f82eb"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-embed/Embed/zipball/84d02e32b3fa40869e767a5a4d0df0c65a717015",
-                "reference": "84d02e32b3fa40869e767a5a4d0df0c65a717015",
+                "url": "https://api.github.com/repos/php-embed/Embed/zipball/e226bd5de3783d05a7387cbe097412ded75f82eb",
+                "reference": "e226bd5de3783d05a7387cbe097412ded75f82eb",
                 "shasum": ""
             },
             "require": {
@@ -679,7 +679,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-06T18:50:35+00:00"
+            "time": "2026-12-29T15:33:27+00:00"
         },
         {
             "name": "greenlion/php-sql-parser",
@@ -743,22 +743,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "7.19.1",
+            "version": "7.19.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "b63861354193ae6b39c8fba17338076742d3d38e"
+                "reference": "aa93127dc199759e92aaba876cea19f9d1631fd7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/b63861354193ae6b39c8fba17338076742d3d38e",
-                "reference": "b63861354193ae6b39c8fba17338076742d3d38e",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/aa93127dc199759e92aaba876cea19f9d1631fd7",
+                "reference": "aa93127dc199759e92aaba876cea19f9d1631fd7",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
-                "guzzlehttp/promises": "^2.6.2",
-                "guzzlehttp/psr7": "^2.13.8",
+                "guzzlehttp/promises": "^2.6.5",
+                "guzzlehttp/psr7": "^2.13.9",
                 "php": "^7.2.5 || ^8.0",
                 "psr/http-client": "^1.0",
                 "symfony/deprecation-contracts": "^2.5 || ^3.0",
@@ -851,7 +851,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/7.19.1"
+                "source": "https://github.com/guzzle/guzzle/tree/7.19.2"
             },
             "funding": [
                 {
@@ -867,20 +867,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-17T00:46:39+00:00"
+            "time": "2026-12-26T16:10:38+00:00"
         },
         {
             "name": "guzzlehttp/promises",
-            "version": "2.6.2",
+            "version": "2.6.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/promises.git",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd"
+                "reference": "293a170c8f93052adda4a6b96d56f50e434fa36e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/promises/zipball/72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
-                "reference": "72e93ed2b1f3d8c09d1460c950bd5726face7ccd",
+                "url": "https://api.github.com/repos/guzzle/promises/zipball/293a170c8f93052adda4a6b96d56f50e434fa36e",
+                "reference": "293a170c8f93052adda4a6b96d56f50e434fa36e",
                 "shasum": ""
             },
             "require": {
@@ -935,7 +935,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/promises/issues",
-                "source": "https://github.com/guzzle/promises/tree/2.6.2"
+                "source": "https://github.com/guzzle/promises/tree/2.6.5"
             },
             "funding": [
                 {
@@ -951,20 +951,20 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-21T03:45:23+00:00"
+            "time": "2026-12-26T16:04:05+00:00"
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "2.13.8",
+            "version": "2.13.9",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3"
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
-                "reference": "18359f9bc85cd6827f5dc59fc820499fc2ddd9f3",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/028e99fa327daac5d032c42c70d2f2c3eee69886",
+                "reference": "028e99fa327daac5d032c42c70d2f2c3eee69886",
                 "shasum": ""
             },
             "require": {
@@ -1054,7 +1054,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/2.13.8"
+                "source": "https://github.com/guzzle/psr7/tree/2.13.9"
             },
             "funding": [
                 {
@@ -1070,7 +1070,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-15T23:17:28+00:00"
+            "time": "2026-12-26T16:05:29+00:00"
         },
         {
             "name": "intervention/gif",
@@ -1625,16 +1625,16 @@
         },
         {
             "name": "masterminds/html5",
-            "version": "2.13.0",
+            "version": "2.15.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Masterminds/html5-php.git",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd"
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/a0d4fa584963d60c6abef6606e1f11ad91df07fd",
-                "reference": "a0d4fa584963d60c6abef6606e1f11ad91df07fd",
+                "url": "https://api.github.com/repos/Masterminds/html5-php/zipball/22508b6c6e2c2755476053289eb98a7241717519",
+                "reference": "22508b6c6e2c2755476053289eb98a7241717519",
                 "shasum": ""
             },
             "require": {
@@ -1687,9 +1687,9 @@
             ],
             "support": {
                 "issues": "https://github.com/Masterminds/html5-php/issues",
-                "source": "https://github.com/Masterminds/html5-php/tree/2.13.0"
+                "source": "https://github.com/Masterminds/html5-php/tree/2.15.1"
             },
-            "time": "2026-12-08T21:56:46+00:00"
+            "time": "2026-12-28T19:30:37+00:00"
         },
         {
             "name": "monolog/monolog",
@@ -3627,16 +3627,16 @@
         },
         {
             "name": "silverstripe/vendor-plugin",
-            "version": "3.0.0",
+            "version": "3.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/silverstripe/vendor-plugin.git",
-                "reference": "4f4a43a0cdc98fb78ec67e867025cf8d4548bced"
+                "reference": "20f8d5d414c505ced1b93a0d7286cb8d72e1d916"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/silverstripe/vendor-plugin/zipball/4f4a43a0cdc98fb78ec67e867025cf8d4548bced",
-                "reference": "4f4a43a0cdc98fb78ec67e867025cf8d4548bced",
+                "url": "https://api.github.com/repos/silverstripe/vendor-plugin/zipball/20f8d5d414c505ced1b93a0d7286cb8d72e1d916",
+                "reference": "20f8d5d414c505ced1b93a0d7286cb8d72e1d916",
                 "shasum": ""
             },
             "require": {
@@ -3672,9 +3672,9 @@
             "description": "Allows vendor modules to expose directories to the webroot",
             "support": {
                 "issues": "https://github.com/silverstripe/vendor-plugin/issues",
-                "source": "https://github.com/silverstripe/vendor-plugin/tree/3.0.0"
+                "source": "https://github.com/silverstripe/vendor-plugin/tree/3.0.1"
             },
-            "time": "2025-04-11T02:44:53+00:00"
+            "time": "2026-12-27T00:00:46+00:00"
         },
         {
             "name": "silverstripe/versioned",
